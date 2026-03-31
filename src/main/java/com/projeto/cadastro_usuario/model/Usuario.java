@@ -14,6 +14,13 @@ public class Usuario {
     private String telefone;
     private String endereco;
 
+    public Usuario(String id, String nome, String telefone, String endereco) {
+        this.id = id;
+        this.nome = nome;
+        this.telefone = telefone;
+        this.endereco = endereco;
+    }
+
     public String getId() {
         return id;
     }
